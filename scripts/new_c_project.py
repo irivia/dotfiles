@@ -4,17 +4,19 @@ import sys
 import os
 import subprocess
 
+script_dir = os.path.dirname(__file__)
+
 def generate_makefile(project_name):
     makefile=''
     place_holder ='PROJECT_NAME'
-    with open("./makefile_preset", "r") as f:
+    with open(f"{script_dir}/makefile_preset", "r") as f:
         makefile = f.read()
     makefile = makefile.replace(place_holder, project_name)
     return makefile
 
 def generate_main_c():
     main_c=''
-    with open("./preset.c", "r") as f:
+    with open(f"{script_dir}/preset.c", "r") as f:
         main_c = f.read()
     return main_c
 
@@ -40,8 +42,8 @@ def main():
     with open(f"{project_dir}/src/main.c", "a") as f:
         f.write(generate_main_c())
     try:
-        subprocess.call('git init', shell=True, cwd=project_dir)
-        subprocess.call('git branch -M main', shell=True, cwd=project_dir)
+        subprocess.call(f'git -C {project_dir} init', shell=True, cwd=project_dir)
+        subprocess.call(f'git -C {project_dir} branch -M main', shell=True, cwd=project_dir)
     except:
         print("Error! Couldn't initialize git repo")
         exit(1)
