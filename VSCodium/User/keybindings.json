@@ -45,4 +45,19 @@
         "command": "-workbench.action.terminal.toggleTerminal",
         "when": "terminal.active"
     }, 
+    {
+        "key": "shift+l",
+        "command": "workbench.action.nextEditor",
+        "when": "!editorTextFocus && !inputFocus && !terminalFocus"
+    },
+    {
+        "key": "shift+h",
+        "command": "workbench.action.previousEditor",
+        "when": "!editorTextFocus && !inputFocus && !terminalFocus"
+    },  
+    {
+        "key": "space space",
+        "command": "workbench.action.quickOpen",
+        "when": "!editorTextFocus && !inputFocus && !terminalFocus"
+    }
 ]
