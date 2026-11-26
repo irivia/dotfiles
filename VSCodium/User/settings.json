@@ -87,5 +87,7 @@
     "codesnap.showWindowTitle": true,
     "window.menuBarVisibility": "compact",
     "workbench.colorTheme": "Catppuccin Mocha",
+    "markdown-preview-enhanced.codeBlockTheme": "vscode.css",
+    "markdown-preview-enhanced.previewTheme": "vscode.css",
     /* ------------------------- */
 }
