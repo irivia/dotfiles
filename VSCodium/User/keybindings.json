@@ -59,5 +59,9 @@
         "key": "space space",
         "command": "workbench.action.quickOpen",
         "when": "!editorTextFocus && !inputFocus && !terminalFocus"
-    }
+    },
+    {
+        "key": "ctrl+e",
+        "command": "",
+    },
 ]
