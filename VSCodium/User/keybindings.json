@@ -64,4 +64,8 @@
         "key": "ctrl+e",
         "command": "",
     },
+    {
+        "key": "ctrl+space",
+        "command": "",
+    },
 ]
