@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 
 function slink {
-    ln -snf $1 $2
+    ln -snf "$1" "$2"
     echo "linked '$1' to '$2'"
 }
 
@@ -18,17 +18,23 @@ declare -a config=(
     [1]=kanata
     [2]=kitty
     [3]=nvim
-    [4]=VSCodium
-    [5]=fastfetch
-    [6]=tmux
-    [7]=sway
-    [8]=scripts
+    [4]=fastfetch
+    [5]=tmux
+    [6]=sway
+    [7]=scripts
 )
 
 for i in "${home[@]}"; do
-    slink $(realpath $i) $HOME
+    slink "$(realpath "$i")" "$HOME"
 done
 
 for i in "${config[@]}"; do
-    slink $(realpath $i) $CONFIG
+    slink "$(realpath "$i")" "$CONFIG"
+done
+
+mkdir -p "$CONFIG/Code - OSS/User"
+
+for file in "Code - OSS/User/"*.json; do
+    [[ -f "$file" ]] || continue
+    slink "$(realpath "$file")" "$CONFIG/Code - OSS/User"
 done
