@@ -29,7 +29,10 @@ for i in "${home[@]}"; do
 done
 
 for i in "${config[@]}"; do
-    slink "$(realpath "$i")" "$CONFIG"
+    dest_dir="$CONFIG/$i"
+    full_path=$(realpath "$i")
+    mkdir -p "$dest_dir"
+    find "$full_path" -mindepth 1 -maxdepth 1 -exec ln -s -t "$dest_dir" -- {} + 2> /dev/null
 done
 
 mkdir -p "$CONFIG/Code - OSS/User"
