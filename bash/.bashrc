@@ -33,6 +33,7 @@ alias lh="ls -AX"
 alias ff="clear && fastfetch"
 alias cd="z"
 alias newc="~/.config/scripts/new_c_project.py"
+alias emacs="emacsclient -c -a 'emacs'"
 
 # Functions
 function mkcd {
