@@ -22,6 +22,7 @@ declare -a config=(
     [5]=tmux
     [6]=sway
     [7]=scripts
+    [8]=doom
 )
 
 for i in "${home[@]}"; do
