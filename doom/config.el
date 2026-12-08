@@ -98,6 +98,8 @@
 (map! :ni "C-k" #'evil-window-up)
 (map! :map compilation-mode-map :n "C-j" #'evil-window-down)
 (map! :map compilation-mode-map :n "C-k" #'evil-window-up)
+(map! :map Man-mode-map :n "C-j" #'evil-window-down)
+(map! :map Man-mode-map :n "C-k" #'evil-window-up)
 
 (map! :leader
     (:prefix ("x" . "diagnostics")
