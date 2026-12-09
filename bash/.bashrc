@@ -74,8 +74,5 @@ esac
 source /etc/profile.d/emscripten.sh
 
 # Evals
+# eval "$(ssh-agent -s)"
 eval "$(zoxide init bash)"
-eval "$(ssh-agent -s)"
-
-# Clear (duh)
-clear
