@@ -203,3 +203,4 @@
 ;; If you're a dark-mode user who suffers from the "flash of white Emacs" when
 ;; you first open Emacs, uncomment this (and adjust the color as you like).
 (add-to-list 'initial-frame-alist '(background-color . "#181818"))
+(setq default-frame-alist '((undecorated . t)))
