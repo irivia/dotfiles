@@ -71,7 +71,6 @@ esac
 # pnpm end
 
 # Source
-source /etc/profile.d/emscripten.sh
 
 # Evals
 # eval "$(ssh-agent -s)"
